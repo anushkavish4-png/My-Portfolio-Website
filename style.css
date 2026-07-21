@@ -335,6 +335,7 @@ nav ul li a:hover::after {
 
 .hide-work{
     animation: fadeOut .5s ease forwards;
+    display: none;
 }
 
 @keyframes fadeIn{
